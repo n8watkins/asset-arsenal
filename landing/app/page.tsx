@@ -1,7 +1,6 @@
 import { Footer, Nav } from "@/components/Chrome";
 import { SkinDemo } from "@/components/SkinDemo";
 import { compare, faq, pack, steps, uses, workbench } from "@/lib/content";
-import { site } from "@/lib/site";
 
 function Section({ id, eyebrow, title, intro, children }: { id: string; eyebrow: string; title: string; intro?: string; children: React.ReactNode }) {
   return (
@@ -13,17 +12,6 @@ function Section({ id, eyebrow, title, intro, children }: { id: string; eyebrow:
         <div className="mt-12">{children}</div>
       </div>
     </section>
-  );
-}
-
-function Waitlist({ className = "" }: { className?: string }) {
-  return (
-    <a
-      href={site.waitlistUrl}
-      className={`inline-flex items-center justify-center rounded-xl bg-accent px-5 py-3 font-semibold text-accent-ink shadow-lg shadow-accent/20 hover:brightness-110 ${className}`}
-    >
-      Join the waitlist
-    </a>
   );
 }
 
@@ -52,8 +40,10 @@ export default function Home() {
                 to drop in.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <Waitlist />
-                <a href="#how-it-works" className="font-medium text-ink underline-offset-4 hover:underline">
+                <a
+                  href="#how-it-works"
+                  className="inline-flex items-center justify-center rounded-xl bg-accent px-5 py-3 font-semibold text-accent-ink shadow-lg shadow-accent/20 hover:brightness-110"
+                >
                   How it works
                 </a>
               </div>
@@ -158,16 +148,6 @@ export default function Home() {
             ))}
           </dl>
         </Section>
-
-        <section className="border-t border-line">
-          <div className="mx-auto max-w-6xl px-4 py-20 text-center sm:px-6">
-            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Want your page in a new skin?</h2>
-            <p className="mx-auto mt-4 max-w-xl text-lg text-muted">
-              Join the waitlist on n8builds.dev and you&rsquo;ll hear when the first skins are ready to try.
-            </p>
-            <Waitlist className="mt-8" />
-          </div>
-        </section>
       </main>
       <Footer />
     </>

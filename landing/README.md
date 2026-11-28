@@ -4,7 +4,7 @@ The concept page for Asset Arsenal's page skins, at https://assetarsenal.n8build
 The idea, the competition and the cost model are in [`../docs/SKINS_CONCEPT.md`](../docs/SKINS_CONCEPT.md); keep the copy in `lib/content.ts` in step with it.
 
 - Fully static Next.js export (`output: "export"`), served by Cloudflare Workers static assets with no Worker script.
-- The waitlist is on n8builds.dev: every "Join the waitlist" link goes to `https://n8builds.dev/upcoming?interest=asset-arsenal#asset-arsenal`.
+- There is no waitlist: the n8builds.dev waitlist for Asset Arsenal was removed on 2026-11-26, so the page has no sign-up call to action. The only link out is to n8builds.dev, where the product is built in public.
 - The skin demo in the hero (`components/SkinDemo.tsx`) is plain CSS; each skin is a block of CSS variables in `app/globals.css`.
 
 ## Run
