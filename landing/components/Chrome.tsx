@@ -32,12 +32,6 @@ export function Nav() {
             </a>
           ))}
         </div>
-        <a
-          href={site.waitlistUrl}
-          className="whitespace-nowrap rounded-lg bg-accent px-3.5 py-2 text-sm font-semibold text-accent-ink hover:brightness-110"
-        >
-          Join the waitlist
-        </a>
       </nav>
     </header>
   );
@@ -55,9 +49,6 @@ export function Footer() {
           , built in public.
         </p>
         <div className="flex gap-5">
-          <a href={site.waitlistUrl} className="hover:text-ink">
-            Waitlist
-          </a>
           <Link href="/privacy" className="hover:text-ink">
             Privacy
           </Link>

@@ -11,8 +11,6 @@ export const site = {
     "Asset Arsenal reimagines your web page in your brand or any style you describe, then breaks the picture into real, cut-out assets you can put on the page: backgrounds, frames, buttons, icons and illustrations. A concept in development.",
   shortDescription: "Reimagine your page in any style, then ship every asset in it.",
   updated: "2026-11-02",
-  /** The waitlist lives on n8builds.dev, where the product is built in public. */
-  waitlistUrl: "https://n8builds.dev/upcoming?interest=asset-arsenal#asset-arsenal",
   builderUrl: "https://n8builds.dev",
 } as const;
 
